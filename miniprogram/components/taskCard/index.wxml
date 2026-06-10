@@ -1,0 +1,22 @@
+<view class="task-card" bindtap="onTap" bindlongpress="onDelete">
+  <view class="card-left">
+    <view class="icon-wrapper" style="background-color: {{task.color || '#07c160'}};">
+      <text class="icon-text">{{task.icon || '✓'}}</text>
+    </view>
+  </view>
+  <view class="card-center">
+    <text class="task-title">{{task.title || '未命名任务'}}</text>
+    <view class="progress-wrapper">
+      <view class="progress-track">
+        <view class="progress-fill" style="width: {{task.targetDays ? (progress / task.targetDays * 100) : 0}}%;"></view>
+      </view>
+    </view>
+  </view>
+  <view class="card-right">
+    <text class="days-number">{{progress}}</text>
+    <text class="days-unit">天</text>
+  </view>
+  <view class="delete-btn" catchtap="onDelete">
+    <text class="delete-icon">×</text>
+  </view>
+</view>

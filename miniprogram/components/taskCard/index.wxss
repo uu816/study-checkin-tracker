@@ -1,0 +1,103 @@
+.task-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin: 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+  position: relative;
+}
+
+.card-left {
+  margin-right: 20rpx;
+  flex-shrink: 0;
+}
+
+.icon-wrapper {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-text {
+  color: #fff;
+  font-size: 36rpx;
+  line-height: 1;
+}
+
+.card-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.task-title {
+  font-size: 30rpx;
+  color: #333;
+  margin-bottom: 12rpx;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progress-wrapper {
+  width: 100%;
+}
+
+.progress-track {
+  height: 12rpx;
+  background: #f0f0f0;
+  border-radius: 6rpx;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #07c160;
+  border-radius: 6rpx;
+  transition: width 0.3s ease;
+}
+
+.card-right {
+  margin-left: 24rpx;
+  display: flex;
+  align-items: baseline;
+  flex-shrink: 0;
+}
+
+.days-number {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #07c160;
+  line-height: 1;
+}
+
+.days-unit {
+  font-size: 24rpx;
+  color: #999;
+  margin-left: 4rpx;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 12rpx;
+  right: 12rpx;
+  width: 44rpx;
+  height: 44rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-icon {
+  color: #ccc;
+  font-size: 32rpx;
+  line-height: 1;
+}

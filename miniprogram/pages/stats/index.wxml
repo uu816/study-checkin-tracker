@@ -1,0 +1,31 @@
+<view class="container page-stats">
+  <view class="stats-cards">
+    <view class="stats-card">
+      <text class="stats-number">{{totalTasks}}</text>
+      <text class="stats-label">总任务数</text>
+    </view>
+    <view class="stats-card">
+      <text class="stats-number">{{totalCheckins}}</text>
+      <text class="stats-label">累计打卡</text>
+    </view>
+    <view class="stats-card">
+      <text class="stats-number">{{longestStreak}}</text>
+      <text class="stats-label">最长连续</text>
+    </view>
+  </view>
+
+  <view class="chart-card">
+    <view class="chart-title">近7日打卡趋势</view>
+    <view class="chart-body">
+      <view class="chart-bar-wrap" wx:for="{{chartData}}" wx:key="key">
+        <view class="bar-track">
+          <view
+            class="bar-fill"
+            style="height: {{(item.count / maxCount) * 240}}rpx;"
+          />
+        </view>
+        <text class="bar-label">{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+</view>

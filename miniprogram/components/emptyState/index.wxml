@@ -1,0 +1,9 @@
+<view class="empty-state">
+  <view class="empty-icon">
+    <text wx:if="{{icon}}" class="icon-text">{{icon}}</text>
+    <view wx:else class="default-icon">
+      <view class="icon-plus"></view>
+    </view>
+  </view>
+  <text class="empty-text">{{text}}</text>
+</view>

@@ -1,0 +1,51 @@
+<view class="container page-task-form">
+  <view class="form-card">
+    <view class="form-item">
+      <text class="form-label">任务名称</text>
+      <input
+        class="form-input"
+        placeholder="请输入任务名称"
+        value="{{title}}"
+        bindinput="onTitleInput"
+        maxlength="50"
+      />
+    </view>
+
+    <view class="form-item">
+      <text class="form-label">图标</text>
+      <picker bindchange="onIconChange" value="{{iconIndex}}" range="{{iconList}}">
+        <view class="picker-value">{{iconList[iconIndex]}}</view>
+      </picker>
+    </view>
+
+    <view class="form-item">
+      <text class="form-label">目标天数</text>
+      <view class="slider-wrap">
+        <slider
+          min="1"
+          max="365"
+          value="{{targetDays}}"
+          show-value
+          activeColor="#07c160"
+          bindchange="onTargetDaysChange"
+        />
+      </view>
+    </view>
+
+    <view class="form-item">
+      <text class="form-label">提醒时间</text>
+      <picker mode="time" value="{{remindTime}}" bindchange="onRemindTimeChange">
+        <view class="picker-value">{{remindTime}}</view>
+      </picker>
+    </view>
+  </view>
+
+  <button
+    class="submit-btn"
+    type="primary"
+    loading="{{loading}}"
+    bindtap="onSubmit"
+  >
+    {{mode === 'create' ? '创建任务' : '保存修改'}}
+  </button>
+</view>

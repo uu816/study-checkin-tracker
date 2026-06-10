@@ -1,0 +1,21 @@
+# Checklist
+
+- [x] `miniprogram/app.js` 已填入云环境 ID `cloud1-d3gtt6bw9ebef9fdb`
+- [x] `miniprogram/app.json` 已注册 4 个新页面并配置 TabBar
+- [x] 4 个页面的目录与基础 json 文件已创建
+- [x] 3 个自定义组件的目录与基础 json 文件已创建
+- [x] 云函数 `cloudfunctions/studyCheckin/` 目录结构与 package.json 已创建
+- [x] 云函数 `createTask` 路由已实现
+- [x] 云函数 `updateTask` 路由已实现
+- [x] 云函数 `deleteTask` 路由已实现（含级联删除 checkins）
+- [x] 云函数 `getTaskList` 路由已实现（按 createTime 降序）
+- [x] 云函数 `doCheckin` 路由已实现（先查后插防重复）
+- [x] 云函数 `getCheckinList` 路由已实现（支持日期过滤）
+- [x] 云函数 `getStats` 路由已实现（含最长连续天数）
+- [x] `components/calendar/index` 组件已实现（7列网格、日期高亮、月份切换）
+- [x] `components/taskCard/index` 组件已实现（标题、图标、进度条、最近打卡时间）
+- [x] `components/emptyState/index` 组件已实现
+- [x] `pages/index/index` 任务列表页已实现
+- [x] `pages/taskForm/index` 任务表单页已实现
+- [x] `pages/checkin/index` 打卡详情页已实现
+- [x] `pages/stats/index` 统计页已实现

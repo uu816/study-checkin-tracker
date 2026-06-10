@@ -1,0 +1,31 @@
+.page-index {
+  min-height: 100vh;
+  padding: 24rpx 32rpx 160rpx;
+  box-sizing: border-box;
+}
+
+.task-list {
+  width: 100%;
+}
+
+.fab {
+  position: fixed;
+  right: 40rpx;
+  bottom: 120rpx;
+  width: 100rpx;
+  height: 100rpx;
+  background: #07c160;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 24rpx rgba(7, 193, 96, 0.35);
+  z-index: 100;
+}
+
+.fab-icon {
+  color: #ffffff;
+  font-size: 48rpx;
+  font-weight: 300;
+  line-height: 1;
+}

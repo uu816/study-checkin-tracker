@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "taskCard": "/components/taskCard/index",
+    "emptyState": "/components/emptyState/index"
+  }
+}

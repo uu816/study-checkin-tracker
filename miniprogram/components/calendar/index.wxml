@@ -1,0 +1,21 @@
+<view class="calendar">
+  <view class="calendar-header">
+    <view class="arrow" bindtap="prevMonth">‹</view>
+    <view class="title">{{year}}年{{month < 10 ? '0' + month : month}}月</view>
+    <view class="arrow" bindtap="nextMonth">›</view>
+  </view>
+  <view class="weekdays">
+    <view class="weekday" wx:for="{{['日','一','二','三','四','五','六']}}" wx:key="*this">{{item}}</view>
+  </view>
+  <view class="days">
+    <view
+      class="day {{item.isCurrentMonth ? '' : 'other-month'}} {{item.isToday ? 'today' : ''}} {{item.checked ? 'checked' : ''}}"
+      wx:for="{{days}}"
+      wx:key="dateStr"
+      data-date="{{item.dateStr}}"
+      bindtap="onTapDate"
+    >
+      <text class="day-text">{{item.day}}</text>
+    </view>
+  </view>
+</view>

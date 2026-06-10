@@ -1,0 +1,16 @@
+<view class="container page-index">
+  <view class="task-list">
+    <taskCard
+      wx:for="{{tasks}}"
+      wx:key="_id"
+      task="{{item}}"
+      bind:tap="onTaskTap"
+      bind:delete="onDeleteTask"
+    />
+    <emptyState wx:if="{{!loading && tasks.length === 0}}" text="暂无学习任务，点击右下角添加" />
+  </view>
+
+  <view class="fab" bindtap="onAddTap">
+    <text class="fab-icon">+</text>
+  </view>
+</view>

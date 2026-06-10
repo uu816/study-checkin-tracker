@@ -1,0 +1,80 @@
+.calendar {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin: 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+
+.title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.arrow {
+  font-size: 40rpx;
+  color: #666;
+  padding: 10rpx 30rpx;
+  line-height: 1;
+}
+
+.weekdays {
+  display: flex;
+  margin-bottom: 16rpx;
+}
+
+.weekday {
+  flex: 1;
+  text-align: center;
+  font-size: 24rpx;
+  color: #999;
+}
+
+.days {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.day {
+  width: 14.28%;
+  height: 84rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.day-text {
+  width: 64rpx;
+  height: 64rpx;
+  line-height: 64rpx;
+  text-align: center;
+  border-radius: 50%;
+  font-size: 28rpx;
+  color: #333;
+}
+
+.other-month .day-text {
+  color: #ccc;
+}
+
+.today .day-text {
+  border: 2rpx solid #07c160;
+}
+
+.checked .day-text {
+  background-color: #07c160;
+  color: #fff;
+}
+
+.today.checked .day-text {
+  border: 2rpx solid #fff;
+}
